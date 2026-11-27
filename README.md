@@ -6,7 +6,7 @@
 
 Site de uma página para um estúdio de sobrancelhas, com uma linha que mede a sobrancelha ao abrir e acessibilidade desde o começo.
 
-[Ver o site](https://fio-estudio.pages.dev/) · [Declaração de acessibilidade](https://fio-estudio.pages.dev/acessibilidade.html) · [Privacidade](https://fio-estudio.pages.dev/privacidade.html)
+[Ver o site](https://fio-d5h.pages.dev/) · [Declaração de acessibilidade](https://fio-d5h.pages.dev/acessibilidade.html) · [Privacidade](https://fio-d5h.pages.dev/privacidade.html)
 
 ![Status: exemplo de portfólio](https://img.shields.io/badge/status-exemplo%20de%20portf%C3%B3lio-8A4528)
 ![WCAG 2.2 AA](https://img.shields.io/badge/WCAG-2.2%20AA-2A1F1A)
@@ -56,7 +56,7 @@ Testes rodados em 26/11/2026, no site servido localmente (sem a compressão da C
 |---|---|
 | axe-core (WCAG 2.2 AA) | 0 violações em 390 e 1440 px, com e sem movimento reduzido, e com texto em 160% |
 | html-validate e validador W3C (vnu) | 0 erros nas 4 páginas |
-| Lighthouse no celular | Desempenho 90 · Acessibilidade 100 · Boas práticas 100 · SEO 69 (só por causa do `noindex` de exemplo) |
+| Lighthouse no celular | Desempenho 90 · Acessibilidade 100 · Boas práticas 100 · SEO 100 |
 | Lighthouse no computador | Desempenho 99 · Acessibilidade 100 · Boas práticas 100 |
 | Peso da primeira carga (celular) | cerca de 490 KB |
 | Texto em 160% | Nada passa da largura da tela em 390 px |
@@ -117,7 +117,7 @@ fio/
 
 ## Publicar
 
-Cloudflare Pages, ligado a este repositório (**Connect to Git**): Framework preset **None**, Build command **vazio**, Build output directory **/**. Cada mudança na branch `main` vai para o ar sozinha. Enquanto for exemplo, o site fica com `noindex`, e o `robots.txt` libera só os robôs de prévia de link.
+Cloudflare Pages, ligado a este repositório (**Connect to Git**): Framework preset **None**, Build command **vazio**, Build output directory **/**. Cada mudança na branch `main` vai para o ar sozinha. O site está aberto ao Google: `robots.txt` liberado, `sitemap.xml`, dados estruturados (estúdio, serviços com preço e dúvidas frequentes) e o arquivo `_headers` com cache e cabeçalhos de segurança. Como é um exemplo, a descrição e os dados estruturados dizem que o estúdio é fictício.
 
 ## Créditos
 
