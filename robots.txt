@@ -1,0 +1,15 @@
+# Exemplo de portfólio: fora do Google, mas o link mostra a prévia nas redes
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: WhatsApp
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: TelegramBot
+User-agent: Slackbot
+User-agent: Discordbot
+Allow: /
+
+User-agent: *
+Disallow: /
+
+Sitemap: https://fio-estudio.pages.dev/sitemap.xml
