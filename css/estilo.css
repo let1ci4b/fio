@@ -256,7 +256,7 @@ p+p{margin-top:var(--e2)}
 .acess-nota{font-size:calc(13px * var(--fs,1));line-height:1.4;color:var(--lilas-claro)}
 .acess-aviso{position:fixed;right:16px;bottom:84px;z-index:66;width:min(360px,calc(100vw - 32px));background:var(--creme);color:var(--cacau);border:2px solid var(--roxo);border-radius:20px;padding:var(--e3);box-shadow:0 18px 48px rgba(42,31,26,.3);display:grid;gap:var(--e1)}
 .js:not(.reduzido) .acess-aviso{animation:sobe .6s 3.6s cubic-bezier(.22,1,.36,1) both}
-@keyframes sobe{from{opacity:0;transform:translateY(24px)}}
+@keyframes sobe{0%{visibility:hidden;transform:translateY(24px)}1%{visibility:visible}100%{visibility:visible;transform:none}}
 .acess-aviso p+p{margin-top:0}
 .acess-aviso-t{font-size:calc(18px * var(--fs,1))}
 .acess-aviso-acoes{display:flex;flex-wrap:wrap;gap:var(--e1);margin-top:var(--e1)}
