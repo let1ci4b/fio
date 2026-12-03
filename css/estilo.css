@@ -72,6 +72,12 @@ p+p{margin-top:var(--e2)}
 .topo-nav a{font-size:calc(15px * var(--fs,1));color:var(--cacau)}
 .topo .botao{min-height:44px}
 @media (max-width:1023px){.topo-nav{display:none}.topo{grid-template-columns:auto 1fr;top:16px;left:16px;right:16px;height:56px;padding:0 6px 0 18px}.topo .botao{justify-self:end}}
+/* Barra de progresso do menu (nível 1, só CSS, como no site-modelo, 03/12/2026): cresce com a rolagem.
+   Navegador sem suporte: a barra não aparece. Movimento reduzido ou "parar animações": some. */
+.topo::after{content:"";position:absolute;left:24px;right:24px;bottom:5px;height:3px;border-radius:3px;background:var(--henna);transform:scaleX(0);transform-origin:left;pointer-events:none}
+@supports (animation-timeline: scroll()){.topo::after{animation:progresso-topo linear both;animation-timeline:scroll(root)}}
+@keyframes progresso-topo{to{transform:scaleX(1)}}
+html.reduzido .topo::after{display:none}
 
 /* abertura: a foto num cartão arredondado com o nome gigante por cima (referência: pin "sage" da pasta website inspo) */
 .abertura{padding:12px 12px 0}
