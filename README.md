@@ -31,7 +31,7 @@ Site de uma página para um estúdio de sobrancelhas, com uma linha que mede a s
 | **Tipo** | Site de uma página, nível 2 de movimento |
 | **Público** | Mulheres e homens de 14 a 90 anos que querem sobrancelha natural |
 | **Versão** | 1.0 · novembro de 2026 |
-| **Feito por** | [Letícia Beatriz](https://portfolio-85x.pages.dev/) |
+| **Feito por** | [Letícia Beatriz](https://leticiabeatriz.dev.br/) |
 
 ## Destaques
 
@@ -123,4 +123,4 @@ Cloudflare Pages, ligado a este repositório (**Connect to Git**): Framework pre
 
 Design, código e conteúdo: **Letícia Beatriz**. Fontes Instrument Serif e Instrument Sans (SIL Open Font License). Animações com GSAP (licença padrão da GreenSock, gratuita). Imagens geradas por IA (Gemini), ilustrativas.
 
-<div align="center"><sub>Feito com cuidado em Palhoça (SC) · <a href="https://portfolio-85x.pages.dev/">Letícia Beatriz</a></sub></div>
+<div align="center"><sub>Feito com cuidado em Palhoça (SC) · <a href="https://leticiabeatriz.dev.br/">Letícia Beatriz</a></sub></div>
